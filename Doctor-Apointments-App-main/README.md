@@ -1,0 +1,1 @@
+Doctor Appointments App** is a digital solution that helps patients avoid long hospital queues and early visits by booking doctor appointments remotely. It saves time, reduces congestion, and provides a simple, organized way to access healthcare services.
